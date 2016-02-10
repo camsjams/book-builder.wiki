@@ -1,10 +1,10 @@
 When it comes to hosting a [Book Builder](https://github.com/camsjams/book-builder) book, there are a few questions to ask yourself.
 
 1. Do you want the book to be publicly accessible?
- * If you answered **yes**, then you can go ahead and make a fork of Book Builder and start writing away on a [Github](http://github.com) or [BitBucket](https://bitbucket.org) Git repo
+ * If you answered **yes**, then you can go ahead and make a fork of Book Builder and start writing away on a [Github](http://github.com) or [Bitbucket](https://bitbucket.org) Git repo
  * If you answered **no**, then you will need a private repository. You can obtain one via:
     * [Github private repos from $7/month](https://github.com/pricing)
-    * [BitBucket private repos start for free](https://bitbucket.org/product/pricing)
+    * [Bitbucket private repos start for free](https://bitbucket.org/product/pricing)
 2. Do you want to share the book drafts with other collaborators?
  * If you answered **yes** then you will want your Git repo available on the internet, please refer to question 1 for more considerations
  * If you answered **no**, then you could technically just have a local Git repository directly on your computer, but you wouldn't gain the benefits of a distributed backup
