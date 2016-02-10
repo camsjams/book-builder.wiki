@@ -1,4 +1,4 @@
-When it comes to hosting a [Book Builder](https://github.com/camsjams/book-builder) book, there are a few questions to ask.
+When it comes to hosting a [Book Builder](https://github.com/camsjams/book-builder) book, there are a few questions to ask yourself.
 
 1. Do you want the book to be publicly accessible?
  * If you answered **yes**, then you can go ahead and make a fork of Book Builder and start writing away on a [Github](http://github.com) or [BitBucket](https://bitbucket.org) Git repo
