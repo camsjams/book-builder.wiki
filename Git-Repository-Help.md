@@ -15,3 +15,4 @@ When it comes to hosting a [Book Builder](https://github.com/camsjams/book-build
  * Push you commits to your Git origin repo at least once a day
  * Remember that each state of the document that is committed is *forever* available, so feel free to delete or remove documents at will (once they have been **added and committed** they are safe in the version history)
  * Use an editor with autosave which can help make a good crash plan in the event that your computer fails
+ * Read this helpful guide [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
